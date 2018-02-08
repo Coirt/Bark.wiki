@@ -1,3 +1,3 @@
-Hello and Welcome to the Bark wiki.
+Hey you, Welcome to the Bark wiki.
 
 # TBD
