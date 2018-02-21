@@ -26,4 +26,4 @@ Based on Audible Instruments Utilities a.k.a Kinks makes more sense to have 4.
 
 
 ----------
-If you have any further curiosities please don't hesitate to ask.
+If you have any further curiosities or issues please don't hesitate to ask. 
