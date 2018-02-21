@@ -23,3 +23,7 @@ The volume is linear I am working on making it logarithmic. Updates to follow.
 # Quad Logic
 
 Based on Audible Instruments Utilities a.k.a Kinks makes more sense to have 4.
+
+
+----------
+If you have any further curiosities please don't hesitate to ask.
