@@ -19,6 +19,9 @@ note - if you invert the signal you will need to change the PW to 10
 
 #Logic
 ----------
+
+### **splitting**
+
 You could us Logic in a number of ways one way is to split an LFO signals min/max values.
 
 ![](https://github.com/Coirt/Bark/blob/master/image/SplitLFO.gif)
