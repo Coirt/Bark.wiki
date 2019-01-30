@@ -11,7 +11,7 @@ Trim LFO is based on the Fundamental LFO's and adds the functionality of Kinks/U
 
 ### **Clock**
 
-You can use any LFO as a clock once the parameters are set correctly. In Rack a clock responds to a pulse between 1v and 2v. On Trim Set the pulse width (PW knob) to -10 and set the second offset between -1.0 and -0.0 take the Sqr output, in the offset section  and connect it to any clock input. The frequency on the display is your clock. As a rule of thump multiply the frequency display value by 60 to get the BPM: 1.9453889*60 = 116.723bpm 
+Any LFO with a Square wave and a pulse width can be used as a clock once the parameters are set correctly. In Rack a clock responds to a pulse between 1v and 2v. On Trim Set the pulse width (PW knob) to -10 and set offset 2 between -1.0 and -0.0 take the Sqr output, in the offset section and connect it to any clock input. The frequency on the display is your clock. As a rule of thump multiply the frequency display value by 60 to get the BPM: 1.9453889*60 = 116.723bpm 
 
 note - if you invert the signal you will need to change the PW to 10
 
