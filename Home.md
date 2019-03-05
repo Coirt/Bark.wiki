@@ -19,7 +19,7 @@ note - if you invert the signal you will need to change the PW to 10
 
 ### **Phase**
 
-There is a manual phase button on both versions of Trim LFO, clicking on this will reset the phase to 0 and start cycling the LFO. You could sync this using any sequencer. A 4 times the speed of the LFO will give more steps to sync to. A 4x clock will give 8 steps to sync to 8x will give 16 steps, etc. So it is possible to get any phase out of any LFO using this technique.
+There is a manual phase button (just under the Reset Port "RST" label) on both versions of Trim LFO, clicking on this will reset the phase to 0 and start cycling the LFO. You could sync this using any sequencer. A 4 times the speed of the LFO will give more steps to sync to. A 4x clock will give 8 steps to sync to 8x will give 16 steps, etc. So it is possible to get any phase out of any LFO using this technique.
 
 ![](https://github.com/Coirt/Bark/blob/0.6.4/image/SyncFreePhase.gif?raw=true)
 
