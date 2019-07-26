@@ -7,15 +7,14 @@ Poly Mix is a polyphonic mono to stereo mixer with Polyphonic Level and Pan mod 
 There is a specialised module Poly X (see below) that can be used with Level or Pan inputs as the Merge module from VCV was unable to mimic voltages on disconnected channels which would in turn mute the channel when connected to Poly Level.
 
 ### **Chaining**
-![](https://github.com/Coirt/Bark/blob/master/image/Chaining.JPG?raw=true)
+![](https://github.com/Coirt/Bark/blob/master/image/Chaining.PNG?raw=true)
 ### ***Using an audio merger***
-![](https://github.com/Coirt/Bark/blob/master/image/Chaining2.JPG?raw=true)
+![](https://github.com/Coirt/Bark/blob/master/image/Chaining2.PNG?raw=true)
 
 # Poly X 
 ----------
 Is a poly merger with mute buttons. The way it works is the same as VCV Merge with an option to set disconnected input channels to 1v when the button is in the Open state (green light indicator). When there is an input connected you have the option to Mute the poly channel (red light indicator). The Blue light indicates a poly connection as with VCV Merge.
 
-![](https://github.com/Coirt/Bark/blob/master/image/PolyX.JPG?raw=true)
 
 # Clamp 
 ----------
@@ -23,7 +22,7 @@ Clamp will limit a signal to the voltages set on the display. It is much like Tr
 
 There is also a very experimental link knob on Clamp, that when engaged will link both parameters to the inverse of each other. This was somewhat buggy in testing, so if the knobs get funky you can quickly press the padding button to reset the parameters.
 
-![](https://github.com/Coirt/Bark/blob/master/image/Clamp.jpg?raw=true)
+![](https://github.com/Coirt/Bark/blob/master/image/ClampTrim.gif?raw=true)
 
 
 
@@ -36,15 +35,11 @@ There is also a very experimental link knob on Clamp, that when engaged will lin
 
 Trim LFO is based on the Fundamental LFO's and adds the functionality of Kinks/Utilities Logic section which can Trim/Limit the top and bottom values of the LFO keeping the original wave intact. Extremely useful for Filter sweeps, panning and sequences to name but a few.
 
-![](https://github.com/Coirt/Bark/blob/master/image/Trimming%20an%20LFO.gif?raw=true)
+![](https://github.com/Coirt/Bark/blob/master/image/TrimmingLFO.gif?raw=true)
 
 ### **Clock**
 
-Any LFO with a Square wave and a pulse width can be used as a clock once the parameters are set correctly. In Rack a clock responds to a pulse between 1v and 2v. On Trim Set the pulse width (PW knob) to -10 and set offset 2 between -1.0 and -0.0 take the Sqr output, in the offset section and connect it to any clock input. The frequency/BPM on the display is your clock. As a rule of thump multiply the frequency display value by 60 to get the BPM: 1.9453889*60 = 116.723bpm 
-
-note - if you invert the signal you will need to change the PW to 10
-
-![](https://github.com/Coirt/Bark/blob/0.6.3/image/Using%20TrimLFO%20as%20a%20clock.gif?raw=true)
+Any LFO with a Square wave and a pulse width can be used as a clock once the parameters are set correctly. In Rack a clock usually responds to a pulse between 1v and 2v. On Trim Set the pulse width (PW knob) to 49% and set offset 2 between -1.0 and -0.0 take the Sqr output, in the offset section and connect it to any clock input. The frequency/BPM on the display is your clock. As a rule of thump multiply the frequency value by 60 to get the BPM: 1.9453889*60 = 116.723bpm 
 
 ### **Phase**
 
