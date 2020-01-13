@@ -52,7 +52,7 @@ There is a manual phase button (just under the Reset Port "RST" label) on both v
 # EO Sum
 ----------
 
-Input a Polyphonic signal, outputs a summed Mono signal based on channel number. Odd channels (1, 3, 5, 7... 15) are distributed to the Odd Port. Even channels (2, 4, 6, 8... 16) are distributed to the Even Port. There is a level Param for each distribution (labelled Odd / Even) and lights indicate total active channels. VU / Peak meters representing the summed signals value. If the signal goes above -0dB the white light will flicker indicating inter sample peak distortion (clipping).
+Input a Polyphonic signal, outputs a summed Mono signal based on channel number. Odd channels (1, 3, 5, 7... 15) are distributed to the Odd Port. Even channels (2, 4, 6, 8... 16) are distributed to the Even Port. There is a level Param for each distribution (labelled Odd / Even) and lights indicate total active channels. VU / Peak meters representing the summed signals value. If the signal goes above -0dB the white light will flicker indicating the threshold of inter sample peak distortion (clipping).
 
 TODO: upload image file...
 ![](https://github.com/Coirt/Bark/blob/master/image/EOsum.PNG?raw=true)
