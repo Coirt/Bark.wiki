@@ -39,7 +39,7 @@ Trim LFO is based on the Fundamental LFO's and adds the functionality of Kinks/U
 
 ### **Clock**
 
-Any LFO with a Square wave and a pulse width can be used as a clock. In Rack a clock usually responds to a pulse between 1v and 2v. On Trim LFO set the pulse width (PW knob) to around -49%. The frequency or BPM on the display is your clock. As a rule of thump multiply the frequency value by 60 to get the BPM: 1.9453889*60 = 116.723 beats per minute. Similarly if you want to convert the cycle's per second to a time per cycle you can do so by dividing the frequency 1/0.2 = 5 seconds per cycle or 5 seconds to complete 1 cycle of the LFO. 
+Any LFO with a Square wave and a pulse width can be used as a clock. In Rack a clock usually responds to a pulse between 1v and 2v. On Trim LFO set the pulse width (PW knob) to around -49%. The frequency or BPM on the display is your clock. As a rule of thump multiply the frequency value by 60 to get the BPM: 1.9453889*60 = 116.723 beats per minute. Similarly if you want to convert the cycle's per second to a time interval you can do so by dividing the frequency: 1/0.2hz = 5 seconds per cycle, in other words it will take 5 seconds to complete 1 cycle of the LFO set to 0.2Hz.
 
 ### **Phase**
 
