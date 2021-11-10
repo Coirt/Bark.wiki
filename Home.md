@@ -39,13 +39,15 @@ Trim LFO is based on the Fundamental LFO's and adds the functionality of Kinks/U
 
 ### **Clock**
 
-Any LFO with a Square wave and a pulse width can be used as a clock once the parameters are set correctly. In Rack a clock usually responds to a pulse between 1v and 2v. On Trim LFO set the pulse width (PW knob) to 49%. The frequency/BPM on the display is your clock. As a rule of thump multiply the frequency value by 60 to get the BPM: 1.9453889*60 = 116.723 beats per minute. It is possible to use Trim LFO as an oscillator, you just have to speed things up. You can do so quite easily by using one of the offset outputs routed into one of the FM inputs, your v/oct can come from any source and by using the second FM input set to 100%, your fundamental frequency is what will be on the display.
+Any LFO with a Square wave and a pulse width can be used as a clock. In Rack a clock usually responds to a pulse between 1v and 2v. On Trim LFO set the pulse width (PW knob) to around -49%. The frequency or BPM on the display is your clock. As a rule of thump multiply the frequency value by 60 to get the BPM: 1.9453889*60 = 116.723 beats per minute. Similarly if you want to convert the cycle's per second to a time per cycle you can do so by dividing the frequency 1/0.2 = 5 seconds per cycle or 5 seconds to complete 1 cycle of the LFO. 
 
 ### **Phase**
 
 There is a manual phase button (just under the Reset Port "RST" label) on both versions of Trim LFO, clicking on this will reset the phase to 0 and start cycling the LFO. You could sync this using any sequencer or clock or another LFO etc.
 
-![](https://github.com/Coirt/Bark/blob/0.6.4/image/SyncFreePhase.gif?raw=true)
+### **Pseudo Oscillator**
+
+It is possible to use Trim LFO as an oscillator, you just have to speed things up. You can do so quite easily by using one of the offset outputs routed into one of the FM inputs, your v/oct can come from any source and by using the second FM input set to 100%, the display speed/frequency of the LFO becomes your oscillator tuning.
 
 ----------
 
